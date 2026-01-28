@@ -1,0 +1,82 @@
+.no-saved-videos-cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+.no-saved-videos-cont h1 {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.no-saved-videos-cont p {
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.no-saved-videos-cont img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.no-saved-videos-desc {
+  color: #94a3b8;
+}
+
+.saved-videos-cont {
+  margin-top: 20px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.savedVideos-item {
+  color: inherit;
+  text-decoration: none;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.saved-video-thumbnail {
+  width: 100%;
+  height: 220px;
+}
+
+.saved-vid-details {
+  padding: 10px;
+}
+
+@media all and (min-width: 768px) {
+  .no-saved-videos-cont img {
+    width: 300px;
+  }
+
+  .no-saved-videos-cont h1 {
+    font-size: 1.4rem;
+  }
+
+  .no-saved-videos-cont p {
+    font-size: 1rem;
+  }
+
+  .saved-videos-cont {
+    gap: 30px;
+    padding: 15px;
+  }
+
+  .savedVideos-item {
+    flex-direction: row;
+  }
+  .savedVideos-channel-logo {
+    display: none;
+  }
+  .saved-video-thumbnail {
+    min-width: 330px;
+    max-width: 330px;
+  }
+}

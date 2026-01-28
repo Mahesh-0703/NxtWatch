@@ -1,0 +1,41 @@
+.logo-cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-cont img {
+  width: 140px;
+  margin-top: 20px;
+}
+
+.login-cont-form {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.login-cont-form label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  margin-top: 25px;
+}
+
+.checkbox-cont {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+}
+
+.checkbox-cont label {
+  margin-top: 0;
+}
+
+.error-msg {
+  color: #ff0b37;
+  font-family: Roboto;
+  font-size: 1rem;
+  font-weight: bold;
+}

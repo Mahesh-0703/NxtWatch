@@ -1,0 +1,13 @@
+.gaming-videos-cont {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 15px;
+}
+
+@media all and (min-width: 768px) {
+  .gaming-videos-cont {
+    gap: 40px;
+  }
+}

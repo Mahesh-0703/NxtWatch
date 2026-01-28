@@ -1,0 +1,33 @@
+.nav-logo {
+  width: 100px;
+}
+
+.nav-items {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.mobile-nav-items {
+  display: flex;
+  gap: 20px;
+}
+
+.medium-nav-items {
+  display: none;
+}
+
+.profile {
+  width: 30px;
+}
+
+@media all and (min-width: 768px) {
+  .medium-nav-items {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  .mobile-nav-items {
+    display: none;
+  }
+}

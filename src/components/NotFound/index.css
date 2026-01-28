@@ -1,0 +1,55 @@
+.main-section {
+  display: flex;
+}
+
+.cont {
+  background-color: #000000;
+  height: 90vh;
+  width: 100%;
+}
+
+.not-found-main-cont {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found-main-cont img {
+  width: 250px;
+}
+
+.not-found-main-cont h1 {
+  font-size: 1.2rem;
+  font-family: Roboto;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.not-found-main-cont p {
+  color: #475569;
+  font-size: 0.8rem;
+  font-family: Roboto;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media all and (min-width: 768px) {
+  .not-found-main-cont img {
+    width: 400px;
+  }
+
+  .not-found-main-cont h1 {
+    font-size: 1.4rem;
+
+    margin-top: 25px;
+  }
+
+  .not-found-main-cont p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+  }
+}

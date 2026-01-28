@@ -1,0 +1,82 @@
+.link-style {
+  text-decoration: none;
+  color: inherit;
+}
+
+.video-item {
+  width: 100%;
+  max-width: 350px;
+  margin-top: 10px;
+}
+
+.thumbnail {
+  width: 100%;
+}
+
+.video-description {
+  display: flex;
+}
+
+.video-description img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  padding-top: 5px;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.actual-details {
+  margin-left: 5px;
+  padding: 5px;
+}
+
+.channel-video-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sm-video-details {
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+  justify-content: space-between;
+}
+
+.dot {
+  color: #94a3b8;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.breaker {
+  display: flex;
+  align-items: center;
+}
+
+.noner {
+  display: none;
+}
+
+@media all and (min-width: 576px) {
+  .noner {
+    display: block;
+  }
+  .bnoner {
+    display: none;
+  }
+  .channel-video-details{
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: flex-start;
+     gap: 0px;
+     margin-top: 20px;
+  }
+  .sm-video-details{
+    font-size: 1rem;
+  }
+}
